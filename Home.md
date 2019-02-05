@@ -10,7 +10,7 @@ The DSI toolbox for is a metapackage that combines the [headModel](https://githu
 3. Rename the folder as "EEGBrowser", and place it in your eeglab/plugins folder.
 4. Run `eeglab` or `eeglab redraw` (if you don't want to clean your current EEG structure)
 
-## Three functions to rule them all
+## Three functions to rule them all :smiling_imp:  
 * Forward problem solver: [pop_forwardProblem](https://github.com/aojeda/dsi/wiki/Forward-problem-solver)
 * Inverse problem solver: [pop_inverseProblem](https://github.com/aojeda/dsi/wiki/Inverse-problem-solver)
 * Visualization: [pop_eegbrowserx](https://github.com/aojeda/dsi/wiki/EEGBrowserX)
