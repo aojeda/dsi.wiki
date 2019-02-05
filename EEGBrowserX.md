@@ -1,5 +1,4 @@
 # pop_eegbrowserx
-![splash](https://github.com/aojeda/dsi/blob/master/doc/splash.png)
 
 Once the forward and inverse problems were solved, use this function to pop up an interactive figure to:
 * Display `EEG.data` in a time series panel similar to `eegplot`.
@@ -7,7 +6,8 @@ Once the forward and inverse problems were solved, use this function to pop up a
 * Save snapshots of activation at specific latencies.
 * Generate movies.
 
-## Syntax
+## Example
 ```matlab
 pop_eegbrowserx(EEG)
 ```
+![splash](https://github.com/aojeda/dsi/blob/master/doc/splash.png)
