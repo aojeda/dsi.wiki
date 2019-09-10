@@ -11,7 +11,7 @@ EEG = pop_rsbl(EEG, saveFull, account4artifacts, src2roiReductionType, solverTyp
 Input arguments:
 
 * `EEG`: EEGLAB's structure with a valid `EEG.etc.src.hmfile` field, otherwise it calls `pop_forwardModel` to compute the forward model,
-* `saveFull`: enables saving the current density tensor in the cortical space (default: true). This option is necessary to visualize source maps on the cortical surface (e.g., with function `pop_eegbrowserx`). This option can take a lot of RAM, so it is not recommended for processing unepoch data. If the source tensor does not fit into RAM we use memory-mapped files (under the hood).
+* `saveFull`: enables saving the current density tensor in the cortical space (default: true). This option is necessary to visualize source maps on the cortical surface (e.g., with function [`pop_eegbrowserx`](https://github.com/aojeda/dsi/wiki/EEGBrowserX)). This option can take a lot of RAM, so it is not recommended for processing unepoch data. If the source tensor does not fit into RAM we use memory-mapped files (under the hood).
 * `account4artifacts`: enables artifact modeling (default: true).
 * `src2roiReductionType`: method for reducing the source activity from the cortical space to the ROI space (default: *mean*). Supported methods are: *mean* - each ROI takes the mean of the source values within it, *sum* - each ROI takes the sumation of allthe source values within it, *power* - each ROI takes the power of the source values within it (the power makes sense when xyz components are estimated).
 * `solverType`: type of optimization algorithm, just use `bsbl` and move on.
