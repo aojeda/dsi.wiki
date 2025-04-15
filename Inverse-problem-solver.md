@@ -1,9 +1,14 @@
 # `pop_rsbl`: performs Recursive Sparse Bayesian Learning inverse filtering
 
-This function implements the RSBL inverse filtering algorithm described [here](https://www.biorxiv.org/content/10.1101/559450v2). The RSBL algorithm does automatic data cleaning, source separation, and imaging. This implementation works as a filter, sample by sample, trial by trial, so the results are a "cleaned" EEG and source time series of the same trial dimension as the input.
+## Summary
+This function implements the RSBL inverse filtering algorithm described [here](https://doi.org/10.1162/neco_a_01415). The RSBL algorithm does automatic data cleaning, source separation, and imaging. This implementation works as a filter, sample by sample, trial by trial, so the results are a "cleaned" EEG and source time series of the same trial dimension as the input.
 
-**Note**: We will replace the reference above with a more accurate one once our paper is out.
+## Reference 
+If you use this code, please cite our paper below. Thank you!
 
+`Ojeda A, Kreutz-Delgado K, Mishra J. Bridging M/EEG Source Imaging and Independent Component Analysis Frameworks Using Biologically Inspired Sparsity Priors. Neural Comput. 2021 Aug 19;33(9):2408-2438. doi: 10.1162/neco_a_01415. PMID: 34412115; PMCID: PMC8384561.`
+
+## Documentation
 ```matlab
 EEG = pop_rsbl(EEG, saveFull, account4artifacts, src2roiReductionType, solverType, updateFreq)
 ```
